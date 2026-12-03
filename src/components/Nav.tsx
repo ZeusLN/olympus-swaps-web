@@ -99,7 +99,7 @@ const Nav = (props: { network: string; isPro?: boolean }) => {
                     </A>
                     <ExternalLink
                         class="external"
-                        href="https://docs.zeusln.app/swaps/intro">
+                        href="https://docs.zeusln.com/swaps/intro">
                         {t("docs")}
                         <OcLinkexternal2 size={23} />
                     </ExternalLink>
